@@ -215,6 +215,9 @@ fastp \
 # --thread                 : Number of CPU threads to use
 
 
+<img width="864" height="1152" alt="image" src="https://github.com/user-attachments/assets/dde68964-4c12-4ad4-8be9-9a0819697e0a" />
+
+
 ```
 
 ### What does Fastp output?
